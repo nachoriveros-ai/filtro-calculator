@@ -1,1 +1,3 @@
-# filtro-calculator
+# Filtro Calculator
+
+A simple calculator application.
